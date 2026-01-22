@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: "ms-inspector-metallica"
+
+server:
+  port: 8080
+  address:
+
+logging:
+  level:
+    HTTP: INFO
