@@ -15,4 +15,3 @@ public interface CheckDocumentClient {
     FeignCheckResponse checkDocument(@RequestHeader("x-token") String token, @RequestBody FeignCheckRequest feignCheckRequest);
 
 }
-
